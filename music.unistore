@@ -5,22 +5,186 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 1
+    "revision": 2
   },
   "storeContent": [
     {
       "info": {
-        "title": "Dying Light OST",
-        "author": "OST",
+        "title": "A Boogie Wit Da Hoodie ... Drowning ... SLOWED ... REVERB ... VIBED",
+        "author": "Music",
         "version": "1.0",
-        "category": ["Music"],
-        "console": ["3DS"]
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
       },
       "Download MP3": [
         {
           "type": "downloadFile",
-          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Dying%20Light%20OST%20-%20Horizon%20(Main%20Menu%20Theme)%20%7BHD%20Re-Upload%7D.mp3",
-          "output": "sdmc:/music/dyinglight.mp3"
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/A%20Boogie%20Wit%20Da%20Hoodie%20...%20Drowning%20...%20SLOWED%20...%20REVERB%20...%20VIBED.mp3",
+          "output": "sdmc:/music/A Boogie Wit Da Hoodie ... Drowning ... SLOWED ... REVERB ... VIBED.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "AURA FARMER X I MISS THE QUIET",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/AURA%20FARMER%20X%20I%20MISS%20THE%20QUIET.mp3",
+          "output": "sdmc:/music/AURA FARMER X I MISS THE QUIET.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "After Dark - Mr. Kitty (Slowed & Reverb)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/After%20Dark%20-%20Mr.%20Kitty%20%28Slowed%20%26%20Reverb%29.mp3",
+          "output": "sdmc:/music/After Dark - Mr. Kitty (Slowed & Reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "After Dark x Somebody that I used to know (slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/After%20Dark%20x%20Somebody%20that%20I%20used%20to%20know%20%28slowed%29.mp3",
+          "output": "sdmc:/music/After Dark x Somebody that I used to know (slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "After Dark x Sweater Weather (slowed and reverb)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/After%20Dark%20x%20Sweater%20Weather%20%28slowed%20and%20reverb%29.mp3",
+          "output": "sdmc:/music/After Dark x Sweater Weather (slowed and reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "After Dark x Sweater Weather x The Perfect Girl | Slowed + Reverb |",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/After%20Dark%20x%20Sweater%20Weather%20x%20The%20Perfect%20Girl%20%7C%20Slowed%20%2B%20Reverb%20%7C.mp3",
+          "output": "sdmc:/music/After Dark x Sweater Weather x The Perfect Girl | Slowed + Reverb |.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "As The Hours Pass, I Will Let You Know (slowed + reverb)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/As%20The%20Hours%20Pass%2C%20I%20Will%20Let%20You%20Know%20%28slowed%20%2B%20reverb%29.mp3",
+          "output": "sdmc:/music/As The Hours Pass, I Will Let You Know (slowed + reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Dying Light OST - Horizon (Main Menu Theme) {HD Re-Upload}",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Dying%20Light%20OST%20-%20Horizon%20%28Main%20Menu%20Theme%29%20%7BHD%20Re-Upload%7D.mp3",
+          "output": "sdmc:/music/Dying Light OST - Horizon (Main Menu Theme) {HD Re-Upload}.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "after dark x somebody i used to know (slowed + reverb)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/after%20dark%20x%20somebody%20i%20used%20to%20know%20%28slowed%20%2B%20reverb%29.mp3",
+          "output": "sdmc:/music/after dark x somebody i used to know (slowed + reverb).mp3"
         }
       ]
     }
