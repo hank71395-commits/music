@@ -1,0 +1,51 @@
+name: Update UniStore
+on:
+  push:
+    paths:
+      - '**.mp3'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate music.unistore
+        run: |
+          python3 -c '
+          import os, json, urllib.parse
+          files = sorted([f for f in os.listdir(".") if f.lower().endswith(".mp3")])
+          entries = []
+          for f in files:
+              name = os.path.splitext(f)[0]
+              enc = urllib.parse.quote(f)
+              entries.append({
+                  "info": {"title": name, "author": "Music", "version": "1.0", "category": ["Music"], "console": ["3DS"]},
+                  "Download MP3": [{"type": "downloadFile", "file": f"https://raw.githubusercontent.com/hank71395-commits/music/main/{enc}", "output": f"sdmc:/music/{f}"}]
+              })
+          rev = 1
+          if os.path.exists("music.unistore"):
+              try:
+                  rev = json.load(open("music.unistore"))["storeInfo"].get("revision", 1) + 1
+              except Exception:
+                  pass
+          store = {
+              "storeInfo": {
+                  "title": "My Music",
+                  "author": "hank",
+                  "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
+                  "file": "music.unistore",
+                  "version": 3,
+                  "revision": rev
+              },
+              "storeContent": entries
+          }
+          json.dump(store, open("music.unistore", "w"), indent=2)
+          '
+      - name: Commit music.unistore
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add music.unistore
+          git diff --staged --quiet || git commit -m "Auto-update unistore"
+          git push
