@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 11
+    "revision": 12
   },
   "storeContent": [
     {
@@ -705,6 +705,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Monster%20X%20Animal%20I%20Have%20Become%20%28Slowed%20%20Reverb%29.mp3",
           "output": "sdmc:/music/Monster X Animal I Have Become (Slowed  Reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "My Ordinary Life - (Slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/My%20Ordinary%20Life%20-%20%28Slowed%29.mp3",
+          "output": "sdmc:/music/My Ordinary Life - (Slowed).mp3"
         }
       ]
     },
