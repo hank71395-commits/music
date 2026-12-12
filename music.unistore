@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 12
+    "revision": 13
   },
   "storeContent": [
     {
@@ -545,6 +545,46 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Homage%20-%20Slowed%20down%20%2B%20Reverb%20%28tik%20tok%20style%29.mp3",
           "output": "sdmc:/music/Homage - Slowed down + Reverb (tik tok style).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Huss Valley Theme",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Huss%20Valley%20Theme.mp3",
+          "output": "sdmc:/music/Huss Valley Theme.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "I CAME TO GROOVE (Peanut Butter House)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/I%20CAME%20TO%20GROOVE%20%28Peanut%20Butter%20House%29.mp3",
+          "output": "sdmc:/music/I CAME TO GROOVE (Peanut Butter House).mp3"
         }
       ]
     },
