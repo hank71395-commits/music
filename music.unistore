@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 5
+    "revision": 6
   },
   "storeContent": [
     {
@@ -570,6 +570,26 @@
     },
     {
       "info": {
+        "title": "On My Own X After Dark Super Slowed + Reverb",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/On%20My%20Own%20X%20After%20Dark%20Super%20Slowed%20%2B%20Reverb.mp3",
+          "output": "sdmc:/music/On My Own X After Dark Super Slowed + Reverb.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
         "title": "Perfect Face Laydownrot (slowed)",
         "author": "Music",
         "version": "1.0",
@@ -605,6 +625,46 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/SIAMES-%20The%20Wolf%20Slowed.mp3",
           "output": "sdmc:/music/SIAMES- The Wolf Slowed.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Trap Royalty (Extended Version)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Trap%20Royalty%20%28Extended%20Version%29.mp3",
+          "output": "sdmc:/music/Trap Royalty (Extended Version).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Trap Royalty (SLOWED) (EXTENDED)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Trap%20Royalty%20%28SLOWED%29%20%28EXTENDED%29.mp3",
+          "output": "sdmc:/music/Trap Royalty (SLOWED) (EXTENDED).mp3"
         }
       ]
     },
