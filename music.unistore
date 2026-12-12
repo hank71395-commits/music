@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 14
+    "revision": 15
   },
   "storeContent": [
     {
@@ -625,6 +625,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Jay_Sean_-_Ride_It_SLOWED.mp3",
           "output": "sdmc:/music/Jay_Sean_-_Ride_It_SLOWED.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Jupiter Kids",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Jupiter%20Kids.mp3",
+          "output": "sdmc:/music/Jupiter Kids.mp3"
         }
       ]
     },
