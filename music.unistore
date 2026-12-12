@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 6
+    "revision": 7
   },
   "storeContent": [
     {
@@ -125,6 +125,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/After%20Dark%20x%20Sweater%20Weather%20x%20The%20Perfect%20Girl%20%7C%20Slowed%20%2B%20Reverb%20%7C.mp3",
           "output": "sdmc:/music/After Dark x Sweater Weather x The Perfect Girl | Slowed + Reverb |.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Alximo \u2013 \ud835\ude4b\ud835\ude56\ud835\ude65\ud835\ude56\ud835\ude67\ud835\ude56\ud835\ude6f\ud835\ude6f\ud835\ude5e (\ud835\ude3f\ud835\ude6a\ud835\ude57\ud835\ude68\ud835\ude69\ud835\ude5a\ud835\ude65) \u2022 \ud835\ude4e\ud835\ude6a\ud835\ude65\ud835\ude5a\ud835\ude67 \ud835\ude4e\ud835\ude61\ud835\ude64\ud835\ude6c\ud835\ude5a\ud835\ude59",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Alximo%20%E2%80%93%20%F0%9D%99%8B%F0%9D%99%96%F0%9D%99%A5%F0%9D%99%96%F0%9D%99%A7%F0%9D%99%96%F0%9D%99%AF%F0%9D%99%AF%F0%9D%99%9E%20%28%F0%9D%98%BF%F0%9D%99%AA%F0%9D%99%97%F0%9D%99%A8%F0%9D%99%A9%F0%9D%99%9A%F0%9D%99%A5%29%20%E2%80%A2%20%F0%9D%99%8E%F0%9D%99%AA%F0%9D%99%A5%F0%9D%99%9A%F0%9D%99%A7%20%F0%9D%99%8E%F0%9D%99%A1%F0%9D%99%A4%F0%9D%99%AC%F0%9D%99%9A%F0%9D%99%99.mp3",
+          "output": "sdmc:/music/Alximo \u2013 \ud835\ude4b\ud835\ude56\ud835\ude65\ud835\ude56\ud835\ude67\ud835\ude56\ud835\ude6f\ud835\ude6f\ud835\ude5e (\ud835\ude3f\ud835\ude6a\ud835\ude57\ud835\ude68\ud835\ude69\ud835\ude5a\ud835\ude65) \u2022 \ud835\ude4e\ud835\ude6a\ud835\ude65\ud835\ude5a\ud835\ude67 \ud835\ude4e\ud835\ude61\ud835\ude64\ud835\ude6c\ud835\ude5a\ud835\ude59.mp3"
         }
       ]
     },
@@ -270,6 +290,26 @@
     },
     {
       "info": {
+        "title": "Drake - One Dance (slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Drake%20-%20One%20Dance%20%28slowed%29.mp3",
+          "output": "sdmc:/music/Drake - One Dance (slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
         "title": "Dying Light OST - Horizon (Main Menu Theme) {HD Re-Upload}",
         "author": "Music",
         "version": "1.0",
@@ -325,6 +365,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Gangnam%20Style%20X%20Give%20Me%20Everything%20%28Slowed%29.mp3",
           "output": "sdmc:/music/Gangnam Style X Give Me Everything (Slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "God's Plan - Drake (Slowed 0.85x)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/God%27s%20Plan%20-%20Drake%20%28Slowed%200.85x%29.mp3",
+          "output": "sdmc:/music/God's Plan - Drake (Slowed 0.85x).mp3"
         }
       ]
     },
@@ -425,6 +485,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/LORD%20VERITY%20-%20I%20MISS%20THE%20QUIET.mp3",
           "output": "sdmc:/music/LORD VERITY - I MISS THE QUIET.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Lady gaga - Paparazzi - slowed (alximo\u2019s remix)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Lady%20gaga%20-%20Paparazzi%20-%20slowed%20%28alximo%E2%80%99s%20remix%29.mp3",
+          "output": "sdmc:/music/Lady gaga - Paparazzi - slowed (alximo\u2019s remix).mp3"
         }
       ]
     },
@@ -590,6 +670,46 @@
     },
     {
       "info": {
+        "title": "Paparazzi (Dubstep) (Slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Paparazzi%20%28Dubstep%29%20%28Slowed%29.mp3",
+          "output": "sdmc:/music/Paparazzi (Dubstep) (Slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Paparazzi (Dubstep) x Clarity (Slowed) - RedstarMusic",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Paparazzi%20%28Dubstep%29%20x%20Clarity%20%28Slowed%29%20-%20RedstarMusic.mp3",
+          "output": "sdmc:/music/Paparazzi (Dubstep) x Clarity (Slowed) - RedstarMusic.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
         "title": "Perfect Face Laydownrot (slowed)",
         "author": "Music",
         "version": "1.0",
@@ -725,6 +845,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/after%20dark%20x%20somebody%20i%20used%20to%20know%20%28slowed%20%2B%20reverb%29.mp3",
           "output": "sdmc:/music/after dark x somebody i used to know (slowed + reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "paparazzi alximo dubstep remix (slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/paparazzi%20alximo%20dubstep%20remix%20%28slowed%29.mp3",
+          "output": "sdmc:/music/paparazzi alximo dubstep remix (slowed).mp3"
         }
       ]
     },
