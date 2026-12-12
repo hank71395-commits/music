@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 13
+    "revision": 14
   },
   "storeContent": [
     {
@@ -585,6 +585,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/I%20CAME%20TO%20GROOVE%20%28Peanut%20Butter%20House%29.mp3",
           "output": "sdmc:/music/I CAME TO GROOVE (Peanut Butter House).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "I Got Five More Nights",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/I%20Got%20Five%20More%20Nights.mp3",
+          "output": "sdmc:/music/I Got Five More Nights.mp3"
         }
       ]
     },
