@@ -1,0 +1,25 @@
+{
+  "storeInfo": {
+    "title": "My Music",
+    "author": "hank",
+    "version": 3
+  },
+  "storeContent": [
+    {
+      "info": {
+        "title": "Dying Light OST",
+        "author": "OST",
+        "version": "1.0",
+        "category": ["Music"],
+        "console": ["3DS"]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://githubusercontent.com",
+          "output": "sdmc:/music/dyinglight.mp3"
+        }
+      ]
+    }
+  ]
+}
