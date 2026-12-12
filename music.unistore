@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 3
+    "revision": 4
   },
   "storeContent": [
     {
@@ -345,6 +345,166 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Harry%20Styles%20-%20As%20It%20Was%20%28Slowed%29.mp3",
           "output": "sdmc:/music/Harry Styles - As It Was (Slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Holy war (super slowed) x william butcher",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Holy%20war%20%28super%20slowed%29%20x%20william%20butcher.mp3",
+          "output": "sdmc:/music/Holy war (super slowed) x william butcher.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Homage - Slowed down + Reverb (tik tok style)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Homage%20-%20Slowed%20down%20%2B%20Reverb%20%28tik%20tok%20style%29.mp3",
+          "output": "sdmc:/music/Homage - Slowed down + Reverb (tik tok style).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Jay_Sean_-_Ride_It_SLOWED",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Jay_Sean_-_Ride_It_SLOWED.mp3",
+          "output": "sdmc:/music/Jay_Sean_-_Ride_It_SLOWED.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "LORD VERITY - I MISS THE QUIET",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/LORD%20VERITY%20-%20I%20MISS%20THE%20QUIET.mp3",
+          "output": "sdmc:/music/LORD VERITY - I MISS THE QUIET.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Little Dark Age x My Ordinary Life ( Don Quixote ) by CapEditz",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Little%20Dark%20Age%20x%20My%20Ordinary%20Life%20%28%20Don%20Quixote%20%29%20by%20CapEditz.mp3",
+          "output": "sdmc:/music/Little Dark Age x My Ordinary Life ( Don Quixote ) by CapEditz.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Men At Work - Who Can It Be Now? - slowed down + reverb - (320 Kbps)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Men%20At%20Work%20-%20Who%20Can%20It%20Be%20Now%3F%20-%20slowed%20down%20%2B%20reverb%20-%20%28320%20Kbps%29.mp3",
+          "output": "sdmc:/music/Men At Work - Who Can It Be Now? - slowed down + reverb - (320 Kbps).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Monster X Animal I Have Become (Slowed  Reverb)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Monster%20X%20Animal%20I%20Have%20Become%20%28Slowed%20%20Reverb%29.mp3",
+          "output": "sdmc:/music/Monster X Animal I Have Become (Slowed  Reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "SIAMES- The Wolf Slowed",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/SIAMES-%20The%20Wolf%20Slowed.mp3",
+          "output": "sdmc:/music/SIAMES- The Wolf Slowed.mp3"
         }
       ]
     },
