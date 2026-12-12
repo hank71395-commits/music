@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 4
+    "revision": 5
   },
   "storeContent": [
     {
@@ -490,6 +490,106 @@
     },
     {
       "info": {
+        "title": "My Ordinary Life X I Got No Time (Slowed-Reverb)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/My%20Ordinary%20Life%20X%20I%20Got%20No%20Time%20%28Slowed-Reverb%29.mp3",
+          "output": "sdmc:/music/My Ordinary Life X I Got No Time (Slowed-Reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "My Ordinary life x I got no time x Discord - The Livingtombstone edit audio Full version",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/My%20Ordinary%20life%20x%20I%20got%20no%20time%20x%20Discord%20-%20The%20Livingtombstone%20edit%20audio%20Full%20version.mp3",
+          "output": "sdmc:/music/My Ordinary life x I got no time x Discord - The Livingtombstone edit audio Full version.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "My ordinary life x I got no time (Best part) (Slowed   reverb)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/My%20ordinary%20life%20x%20I%20got%20no%20time%20%28Best%20part%29%20%28Slowed%20%20%20reverb%29.mp3",
+          "output": "sdmc:/music/My ordinary life x I got no time (Best part) (Slowed   reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "My_Ordinary_Life_X_I_Got_No_Time_Slowed-Reverb_KLICKAUD",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/My_Ordinary_Life_X_I_Got_No_Time_Slowed-Reverb_KLICKAUD.mp3",
+          "output": "sdmc:/music/My_Ordinary_Life_X_I_Got_No_Time_Slowed-Reverb_KLICKAUD.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Perfect Face Laydownrot (slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Perfect%20Face%20Laydownrot%20%28slowed%29.mp3",
+          "output": "sdmc:/music/Perfect Face Laydownrot (slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
         "title": "SIAMES- The Wolf Slowed",
         "author": "Music",
         "version": "1.0",
@@ -510,6 +610,46 @@
     },
     {
       "info": {
+        "title": "White kid with the baggy clothes (full ver)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/White%20kid%20with%20the%20baggy%20clothes%20%28full%20ver%29.mp3",
+          "output": "sdmc:/music/White kid with the baggy clothes (full ver).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "YTDown.com_YouTube_Media_YgJ8i0Qy9dI_Lord-Verity-x-The-Aura-Farmer-Mashup_009_128k",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/YTDown.com_YouTube_Media_YgJ8i0Qy9dI_Lord-Verity-x-The-Aura-Farmer-Mashup_009_128k.mp3",
+          "output": "sdmc:/music/YTDown.com_YouTube_Media_YgJ8i0Qy9dI_Lord-Verity-x-The-Aura-Farmer-Mashup_009_128k.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
         "title": "after dark x somebody i used to know (slowed + reverb)",
         "author": "Music",
         "version": "1.0",
@@ -525,6 +665,46 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/after%20dark%20x%20somebody%20i%20used%20to%20know%20%28slowed%20%2B%20reverb%29.mp3",
           "output": "sdmc:/music/after dark x somebody i used to know (slowed + reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "\u041a\u0438\u043d\u043e \u2014 Good Night (slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/%D0%9A%D0%B8%D0%BD%D0%BE%20%E2%80%94%20Good%20Night%20%28slowed%29.mp3",
+          "output": "sdmc:/music/\u041a\u0438\u043d\u043e \u2014 Good Night (slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "\ud835\ude7c\ud835\ude88 \ud835\ude7e\ud835\ude81\ud835\ude73\ud835\ude78\ud835\ude7d\ud835\ude70\ud835\ude81\ud835\ude88 \ud835\ude7b\ud835\ude78\ud835\ude75\ud835\ude74 - (\ud835\ude68\ud835\ude61\ud835\ude64\ud835\ude6c\ud835\ude5a\ud835\ude59)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/%F0%9D%99%BC%F0%9D%9A%88%20%F0%9D%99%BE%F0%9D%9A%81%F0%9D%99%B3%F0%9D%99%B8%F0%9D%99%BD%F0%9D%99%B0%F0%9D%9A%81%F0%9D%9A%88%20%F0%9D%99%BB%F0%9D%99%B8%F0%9D%99%B5%F0%9D%99%B4%20-%20%28%F0%9D%99%A8%F0%9D%99%A1%F0%9D%99%A4%F0%9D%99%AC%F0%9D%99%9A%F0%9D%99%99%29.mp3",
+          "output": "sdmc:/music/\ud835\ude7c\ud835\ude88 \ud835\ude7e\ud835\ude81\ud835\ude73\ud835\ude78\ud835\ude7d\ud835\ude70\ud835\ude81\ud835\ude88 \ud835\ude7b\ud835\ude78\ud835\ude75\ud835\ude74 - (\ud835\ude68\ud835\ude61\ud835\ude64\ud835\ude6c\ud835\ude5a\ud835\ude59).mp3"
         }
       ]
     }
