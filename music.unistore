@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 7
+    "revision": 8
   },
   "storeContent": [
     {
@@ -25,6 +25,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/A%20Boogie%20Wit%20Da%20Hoodie%20...%20Drowning%20...%20SLOWED%20...%20REVERB%20...%20VIBED.mp3",
           "output": "sdmc:/music/A Boogie Wit Da Hoodie ... Drowning ... SLOWED ... REVERB ... VIBED.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "ADSWTPG",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/ADSWTPG.mp3",
+          "output": "sdmc:/music/ADSWTPG.mp3"
         }
       ]
     },
@@ -525,6 +545,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Little%20Dark%20Age%20x%20My%20Ordinary%20Life%20%28%20Don%20Quixote%20%29%20by%20CapEditz.mp3",
           "output": "sdmc:/music/Little Dark Age x My Ordinary Life ( Don Quixote ) by CapEditz.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "MAW",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/MAW.mp3",
+          "output": "sdmc:/music/MAW.mp3"
         }
       ]
     },
