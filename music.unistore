@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 10
+    "revision": 11
   },
   "storeContent": [
     {
@@ -410,6 +410,46 @@
     },
     {
       "info": {
+        "title": "GTA IV - Soviet Connection ( Slowed and Reverb )",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/GTA%20IV%20-%20Soviet%20Connection%20%28%20Slowed%20and%20Reverb%20%29.mp3",
+          "output": "sdmc:/music/GTA IV - Soviet Connection ( Slowed and Reverb ).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "GTA V - Welcome to Los Santos _ Slowed + Reverb.",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/GTA%20V%20-%20Welcome%20to%20Los%20Santos%20_%20Slowed%20%2B%20Reverb..mp3",
+          "output": "sdmc:/music/GTA V - Welcome to Los Santos _ Slowed + Reverb..mp3"
+        }
+      ]
+    },
+    {
+      "info": {
         "title": "Gangnam Style X Give Me Everything (Slowed)",
         "author": "Music",
         "version": "1.0",
@@ -565,6 +605,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Lady%20gaga%20-%20Paparazzi%20-%20slowed%20%28alximo%E2%80%99s%20remix%29.mp3",
           "output": "sdmc:/music/Lady gaga - Paparazzi - slowed (alximo\u2019s remix).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Little Dark Age x After Dark - BY_ Shall\u00f8t Rikug\u00f8mi - (Slowed Remix)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Little%20Dark%20Age%20x%20After%20Dark%20-%20BY_%20Shall%C3%B8t%20Rikug%C3%B8mi%20-%20%28Slowed%20Remix%29.mp3",
+          "output": "sdmc:/music/Little Dark Age x After Dark - BY_ Shall\u00f8t Rikug\u00f8mi - (Slowed Remix).mp3"
         }
       ]
     },
