@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 2
+    "revision": 3
   },
   "storeContent": [
     {
@@ -150,6 +150,126 @@
     },
     {
       "info": {
+        "title": "Aura Farmer x Lord Verity",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Aura%20Farmer%20x%20Lord%20Verity.mp3",
+          "output": "sdmc:/music/Aura Farmer x Lord Verity.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Billy Idol - Eyes Without a Face (slowed & reverb)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Billy%20Idol%20-%20Eyes%20Without%20a%20Face%20%28slowed%20%26%20reverb%29.mp3",
+          "output": "sdmc:/music/Billy Idol - Eyes Without a Face (slowed & reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Capital Cities - Safe and Sound (slowed  reverb)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Capital%20Cities%20-%20Safe%20and%20Sound%20%28slowed%20%20reverb%29.mp3",
+          "output": "sdmc:/music/Capital Cities - Safe and Sound (slowed  reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Come And Get Your Love (Slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Come%20And%20Get%20Your%20Love%20%28Slowed%29.mp3",
+          "output": "sdmc:/music/Come And Get Your Love (Slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Depeche mode- never let me down again (slowed down)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Depeche%20mode-%20never%20let%20me%20down%20again%20%28slowed%20down%29.mp3",
+          "output": "sdmc:/music/Depeche mode- never let me down again (slowed down).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Dominic_Fike_-_Babydoll_slowed_reverb_KLICKAUD",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Dominic_Fike_-_Babydoll_slowed_reverb_KLICKAUD.mp3",
+          "output": "sdmc:/music/Dominic_Fike_-_Babydoll_slowed_reverb_KLICKAUD.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
         "title": "Dying Light OST - Horizon (Main Menu Theme) {HD Re-Upload}",
         "author": "Music",
         "version": "1.0",
@@ -165,6 +285,66 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Dying%20Light%20OST%20-%20Horizon%20%28Main%20Menu%20Theme%29%20%7BHD%20Re-Upload%7D.mp3",
           "output": "sdmc:/music/Dying Light OST - Horizon (Main Menu Theme) {HD Re-Upload}.mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Excuse Me Sir (Slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Excuse%20Me%20Sir%20%28Slowed%29.mp3",
+          "output": "sdmc:/music/Excuse Me Sir (Slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Gangnam Style X Give Me Everything (Slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Gangnam%20Style%20X%20Give%20Me%20Everything%20%28Slowed%29.mp3",
+          "output": "sdmc:/music/Gangnam Style X Give Me Everything (Slowed).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "Harry Styles - As It Was (Slowed)",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/Harry%20Styles%20-%20As%20It%20Was%20%28Slowed%29.mp3",
+          "output": "sdmc:/music/Harry Styles - As It Was (Slowed).mp3"
         }
       ]
     },
