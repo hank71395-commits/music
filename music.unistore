@@ -5,7 +5,7 @@
     "url": "https://raw.githubusercontent.com/hank71395-commits/music/main/music.unistore",
     "file": "music.unistore",
     "version": 3,
-    "revision": 15
+    "revision": 16
   },
   "storeContent": [
     {
@@ -1085,6 +1085,26 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/after%20dark%20x%20somebody%20i%20used%20to%20know%20%28slowed%20%2B%20reverb%29.mp3",
           "output": "sdmc:/music/after dark x somebody i used to know (slowed + reverb).mp3"
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "king von took her to the o slowed",
+        "author": "Music",
+        "version": "1.0",
+        "category": [
+          "Music"
+        ],
+        "console": [
+          "3DS"
+        ]
+      },
+      "Download MP3": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/hank71395-commits/music/main/king%20von%20took%20her%20to%20the%20o%20slowed.mp3",
+          "output": "sdmc:/music/king von took her to the o slowed.mp3"
         }
       ]
     },
